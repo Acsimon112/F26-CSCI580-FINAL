@@ -3,3 +3,11 @@ Two approaches for layers:
 - Start small, grow to a max size, then narrow down again
 
 For reference, Fahrenheit-112 is Abraham Simon's personal account for work on his home desktop.
+
+
+#TO DO
+1. apply training to class data
+2. validation step
+3. tuning
+4. graphs and data collection
+5. Presentation
